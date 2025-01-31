@@ -8,6 +8,7 @@ import helmet from "helmet";
 import morgan from "morgan";
 import path from "path";
 import { fileURLToPath } from "url";
+import authRoutes from "./routes/auth.js";
 import { register } from "./controllers/auth.js";
 
 /* CONFIGURATIONS (middleware) */
@@ -35,8 +36,11 @@ const storage = multer.diskStorage({
 })
 const upload = multer({ storage });
 
-// ROUTE WITH FILES
+// ROUTE WITH FILES: we don't have this in routes because we need the upload variable right above it
 app.post("/auth/register", upload.single("picture"), register);
+
+// ROUTES
+app.use("/auth", authRoutes);
 
 // MONGOOSE setup
 const PORT = process.env.PORT || 6001;
