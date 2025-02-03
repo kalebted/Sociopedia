@@ -10,6 +10,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import authRoutes from "./routes/auth.js";
 import userRoutes from "./routes/users.js";
+import postRoutes from "./routes/posts.js"
 import { register } from "./controllers/auth.js";
 
 /* CONFIGURATIONS (middleware) */
@@ -43,7 +44,9 @@ app.post("/auth/register", upload.single("picture"), register);
 // ROUTES
 app.use("/auth", authRoutes);
 //get user via id, get user friends list, to add/remove friends -- 3 routes
-app.use("/user", userRoutes);
+app.use("/users", userRoutes);
+//post routes
+app.use("/posts", postRoutes);
 
 // MONGOOSE setup
 const PORT = process.env.PORT || 6001;
