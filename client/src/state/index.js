@@ -46,6 +46,6 @@ export const authSlice = createSlice({
   },
 });
 
-export const { setMode, setLogin, setFriends, setPost, setPosts } =
+export const { setMode, setLogin, setLogout, setFriends, setPost, setPosts } =
   authSlice.actions;
 export default authSlice.reducer;

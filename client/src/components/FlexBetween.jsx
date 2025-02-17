@@ -3,7 +3,7 @@ import { styled } from "@mui/material";
 
 // below syntax used and convenient when using css as a component
 const FlexBetween = styled(Box)({
-  display: flex,
+  display: "flex",
   justifyContent: "space-between",
   alignItems: "center",
 })
