@@ -22,16 +22,14 @@ const HomePage = () => {
         <Box flexBasis={isNonMobileScreen ? "26%" : undefined}>
           <UserWidget userId={_id} picturePath={picturePath} />
         </Box>
-        <Box 
+        <Box
           flexBasis={isNonMobileScreen ? "42%" : undefined}
           mt={isNonMobileScreen ? undefined : "2rem"}
         >
           <MyPostWidget picturePath={picturePath} />
           <PostsWidget userId={_id} />
         </Box>
-        {isNonMobileScreen && (
-          <Box flexBasis="26%"></Box>
-        )}
+        {isNonMobileScreen && <Box flexBasis="26%"></Box>}
       </Box>
     </Box>
   );
