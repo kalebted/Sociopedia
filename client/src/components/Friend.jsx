@@ -28,7 +28,7 @@ const Friend = ({ friendId, name, subTitle, userPicturePath }) => {
         method: "PATCH",
         headers: {
           Authorization: `Bearer ${token}`,
-          "Content-Type": "application/json"
+          "Content-Type": "application/json",
         },
       }
     );
